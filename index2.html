@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="sepet_toplam.php" method="POST">
+    Ürün Adı: <input type="text" name="urun" required><br>
+    Fiyat: <input type="number" name="fiyat" step="0.01" required><br>
+    Adet: <input type="number" name="adet" required><br>
+    KDV (%): <input type="number" name="kdv" min="20" required><br>
+    İndirim Kodu: <input type="text" name="kod"><br>
+    <button type="submit">Hesapla</button>
+</form>
+    
+</body>
+</html>
